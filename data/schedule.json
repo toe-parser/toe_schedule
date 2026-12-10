@@ -1,9 +1,9 @@
 {
-  "updatedOn": "2026-12-10T11:10:05Z",
+  "updatedOn": "2026-12-10T11:20:05Z",
   "schedules": {
     "2026-12-10": {
       "1.1": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
@@ -66,13 +66,13 @@
         }
       },
       "1.2": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
-              "start": "14:00",
+              "start": "14:30",
               "end": "17:00",
-              "duration": 10800
+              "duration": 9000
             },
             {
               "start": "22:00",
@@ -80,7 +80,7 @@
               "duration": 7200
             }
           ],
-          "total_duration": 18000
+          "total_duration": 16200
         },
         "data": {
           "00:00": "ON",
@@ -110,8 +110,8 @@
           "12:00": "ON",
           "12:30": "ON",
           "13:00": "ON",
-          "13:30": "GRAY_ZONE",
-          "14:00": "OFF",
+          "13:30": "ON",
+          "14:00": "GRAY_ZONE",
           "14:30": "OFF",
           "15:00": "OFF",
           "15:30": "OFF",
@@ -134,7 +134,7 @@
         }
       },
       "2.1": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
@@ -197,7 +197,7 @@
         }
       },
       "2.2": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
@@ -265,7 +265,7 @@
         }
       },
       "3.1": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
@@ -328,13 +328,13 @@
         }
       },
       "3.2": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
               "start": "11:00",
-              "end": "14:00",
-              "duration": 10800
+              "end": "13:30",
+              "duration": 9000
             },
             {
               "start": "20:00",
@@ -342,7 +342,7 @@
               "duration": 7200
             }
           ],
-          "total_duration": 18000
+          "total_duration": 16200
         },
         "data": {
           "00:00": "ON",
@@ -372,8 +372,8 @@
           "12:00": "OFF",
           "12:30": "OFF",
           "13:00": "OFF",
-          "13:30": "OFF",
-          "14:00": "GRAY_ZONE",
+          "13:30": "GRAY_ZONE",
+          "14:00": "ON",
           "14:30": "ON",
           "15:00": "ON",
           "15:30": "ON",
@@ -396,7 +396,7 @@
         }
       },
       "4.1": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
@@ -459,7 +459,7 @@
         }
       },
       "4.2": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
@@ -527,7 +527,7 @@
         }
       },
       "5.1": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
@@ -595,7 +595,7 @@
         }
       },
       "5.2": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
@@ -663,7 +663,7 @@
         }
       },
       "6.1": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
@@ -726,7 +726,7 @@
         }
       },
       "6.2": {
-        "createdOn": "2026-12-10T13:01:53Z",
+        "createdOn": "2026-12-10T13:19:40Z",
         "outageMeta": {
           "periods": [
             {
