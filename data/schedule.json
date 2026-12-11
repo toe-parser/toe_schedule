@@ -1,9 +1,9 @@
 {
-  "updatedOn": "2026-12-11T16:50:04Z",
+  "updatedOn": "2026-12-11T16:55:05Z",
   "schedules": {
     "2026-12-11": {
       "1.1": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [],
           "total_duration": 0
@@ -60,7 +60,7 @@
         }
       },
       "1.2": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [
             {
@@ -123,7 +123,7 @@
         }
       },
       "2.1": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [
             {
@@ -186,7 +186,7 @@
         }
       },
       "2.2": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [],
           "total_duration": 0
@@ -243,7 +243,7 @@
         }
       },
       "3.1": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [],
           "total_duration": 0
@@ -300,10 +300,16 @@
         }
       },
       "3.2": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
-          "periods": [],
-          "total_duration": 0
+          "periods": [
+            {
+              "start": "18:00",
+              "end": "19:00",
+              "duration": 3600
+            }
+          ],
+          "total_duration": 3600
         },
         "data": {
           "00:00": "ON",
@@ -341,10 +347,10 @@
           "16:00": "ON",
           "16:30": "ON",
           "17:00": "ON",
-          "17:30": "ON",
-          "18:00": "ON",
-          "18:30": "ON",
-          "19:00": "ON",
+          "17:30": "GRAY_ZONE",
+          "18:00": "OFF",
+          "18:30": "OFF",
+          "19:00": "GRAY_ZONE",
           "19:30": "ON",
           "20:00": "ON",
           "20:30": "ON",
@@ -357,16 +363,21 @@
         }
       },
       "4.1": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [
             {
               "start": "09:00",
               "end": "11:30",
               "duration": 9000
+            },
+            {
+              "start": "18:00",
+              "end": "19:00",
+              "duration": 3600
             }
           ],
-          "total_duration": 9000
+          "total_duration": 12600
         },
         "data": {
           "00:00": "ON",
@@ -404,10 +415,10 @@
           "16:00": "ON",
           "16:30": "ON",
           "17:00": "ON",
-          "17:30": "ON",
-          "18:00": "ON",
-          "18:30": "ON",
-          "19:00": "ON",
+          "17:30": "GRAY_ZONE",
+          "18:00": "OFF",
+          "18:30": "OFF",
+          "19:00": "GRAY_ZONE",
           "19:30": "ON",
           "20:00": "ON",
           "20:30": "ON",
@@ -420,7 +431,7 @@
         }
       },
       "4.2": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [],
           "total_duration": 0
@@ -477,7 +488,7 @@
         }
       },
       "5.1": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [],
           "total_duration": 0
@@ -534,7 +545,7 @@
         }
       },
       "5.2": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [
             {
@@ -597,7 +608,7 @@
         }
       },
       "6.1": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [],
           "total_duration": 0
@@ -654,7 +665,7 @@
         }
       },
       "6.2": {
-        "createdOn": "2026-12-11T18:46:03Z",
+        "createdOn": "2026-12-11T18:50:55Z",
         "outageMeta": {
           "periods": [],
           "total_duration": 0
