@@ -1,9 +1,9 @@
 {
-  "updatedOn": "2026-12-14T17:00:05Z",
+  "updatedOn": "2026-12-14T17:25:04Z",
   "schedules": {
     "2026-12-14": {
       "1.1": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -12,12 +12,12 @@
               "duration": 10800
             },
             {
-              "start": "19:30",
+              "start": "20:30",
               "end": "22:00",
-              "duration": 9000
+              "duration": 5400
             }
           ],
-          "total_duration": 19800
+          "total_duration": 16200
         },
         "data": {
           "00:00": "ON",
@@ -58,9 +58,9 @@
           "17:30": "ON",
           "18:00": "ON",
           "18:30": "ON",
-          "19:00": "GRAY_ZONE",
-          "19:30": "OFF",
-          "20:00": "OFF",
+          "19:00": "ON",
+          "19:30": "ON",
+          "20:00": "GRAY_ZONE",
           "20:30": "OFF",
           "21:00": "OFF",
           "21:30": "OFF",
@@ -71,7 +71,7 @@
         }
       },
       "1.2": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -139,7 +139,7 @@
         }
       },
       "2.1": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -149,11 +149,11 @@
             },
             {
               "start": "18:30",
-              "end": "21:30",
-              "duration": 10800
+              "end": "20:30",
+              "duration": 7200
             }
           ],
-          "total_duration": 21600
+          "total_duration": 18000
         },
         "data": {
           "00:00": "ON",
@@ -197,9 +197,9 @@
           "19:00": "OFF",
           "19:30": "OFF",
           "20:00": "OFF",
-          "20:30": "OFF",
-          "21:00": "OFF",
-          "21:30": "GRAY_ZONE",
+          "20:30": "GRAY_ZONE",
+          "21:00": "ON",
+          "21:30": "ON",
           "22:00": "ON",
           "22:30": "ON",
           "23:00": "ON",
@@ -207,7 +207,7 @@
         }
       },
       "2.2": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -275,7 +275,7 @@
         }
       },
       "3.1": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -343,7 +343,7 @@
         }
       },
       "3.2": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -406,7 +406,7 @@
         }
       },
       "4.1": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -474,7 +474,7 @@
         }
       },
       "4.2": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -542,7 +542,7 @@
         }
       },
       "5.1": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -610,7 +610,7 @@
         }
       },
       "5.2": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -678,7 +678,7 @@
         }
       },
       "6.1": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
@@ -746,7 +746,7 @@
         }
       },
       "6.2": {
-        "createdOn": "2026-12-14T18:58:03Z",
+        "createdOn": "2026-12-14T19:22:13Z",
         "outageMeta": {
           "periods": [
             {
