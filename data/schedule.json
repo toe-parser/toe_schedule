@@ -1,9 +1,9 @@
 {
-  "updatedOn": "2026-12-15T13:00:05Z",
+  "updatedOn": "2026-12-15T14:10:05Z",
   "schedules": {
     "2026-12-15": {
       "1.1": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
@@ -71,7 +71,7 @@
         }
       },
       "1.2": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
@@ -139,7 +139,7 @@
         }
       },
       "2.1": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
@@ -207,21 +207,16 @@
         }
       },
       "2.2": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
               "start": "06:00",
               "end": "09:00",
               "duration": 10800
-            },
-            {
-              "start": "16:30",
-              "end": "17:00",
-              "duration": 1800
             }
           ],
-          "total_duration": 12600
+          "total_duration": 10800
         },
         "data": {
           "00:00": "ON",
@@ -256,9 +251,9 @@
           "14:30": "ON",
           "15:00": "ON",
           "15:30": "ON",
-          "16:00": "GRAY_ZONE",
-          "16:30": "OFF",
-          "17:00": "GRAY_ZONE",
+          "16:00": "ON",
+          "16:30": "ON",
+          "17:00": "ON",
           "17:30": "ON",
           "18:00": "ON",
           "18:30": "ON",
@@ -275,7 +270,7 @@
         }
       },
       "3.1": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
@@ -338,7 +333,7 @@
         }
       },
       "3.2": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
@@ -347,12 +342,12 @@
               "duration": 9000
             },
             {
-              "start": "16:30",
+              "start": "17:00",
               "end": "20:00",
-              "duration": 12600
+              "duration": 10800
             }
           ],
-          "total_duration": 21600
+          "total_duration": 19800
         },
         "data": {
           "00:00": "ON",
@@ -387,8 +382,8 @@
           "14:30": "ON",
           "15:00": "ON",
           "15:30": "ON",
-          "16:00": "GRAY_ZONE",
-          "16:30": "OFF",
+          "16:00": "ON",
+          "16:30": "GRAY_ZONE",
           "17:00": "OFF",
           "17:30": "OFF",
           "18:00": "OFF",
@@ -406,7 +401,7 @@
         }
       },
       "4.1": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
@@ -474,7 +469,7 @@
         }
       },
       "4.2": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
@@ -542,7 +537,7 @@
         }
       },
       "5.1": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
@@ -605,7 +600,7 @@
         }
       },
       "5.2": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
@@ -673,7 +668,7 @@
         }
       },
       "6.1": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
@@ -741,7 +736,7 @@
         }
       },
       "6.2": {
-        "createdOn": "2026-12-15T14:58:22Z",
+        "createdOn": "2026-12-15T16:05:30Z",
         "outageMeta": {
           "periods": [
             {
